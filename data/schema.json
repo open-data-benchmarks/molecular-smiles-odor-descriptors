@@ -1,0 +1,574 @@
+{
+  "repo": "molecular-smiles-odor-descriptors",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "Multi-Labelled_Smiles_Odors_dataset.parquet",
+      "rows": 4983,
+      "bytes": 137075,
+      "columns": [
+        {
+          "column": "nonStereoSMILES",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "descriptors",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "alcoholic",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "aldehydic",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "alliaceous",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "almond",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "amber",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "animal",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "anisic",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "apple",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "apricot",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "aromatic",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "balsamic",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "banana",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "beefy",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "bergamot",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "berry",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "bitter",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "black currant",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "brandy",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "burnt",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "buttery",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "cabbage",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "camphoreous",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "caramellic",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "cedar",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "celery",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "chamomile",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "cheesy",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "cherry",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "chocolate",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "cinnamon",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "citrus",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "clean",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "clove",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "cocoa",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "coconut",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "coffee",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "cognac",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "cooked",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "cooling",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "cortex",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "coumarinic",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "creamy",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "cucumber",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "dairy",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "dry",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "earthy",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "ethereal",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "fatty",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "fermented",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "fishy",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "floral",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "fresh",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "fruit skin",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "fruity",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "garlic",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "gassy",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "geranium",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "grape",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "grapefruit",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "grassy",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "green",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "hawthorn",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "hay",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "hazelnut",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "herbal",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "honey",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "hyacinth",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "jasmin",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "juicy",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "ketonic",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "lactonic",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "lavender",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "leafy",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "leathery",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "lemon",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "lily",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "malty",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "meaty",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "medicinal",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "melon",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "metallic",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "milky",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "mint",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "muguet",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "mushroom",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "musk",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "musty",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "natural",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "nutty",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "odorless",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "oily",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "onion",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "orange",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "orangeflower",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "orris",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "ozone",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "peach",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "pear",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "phenolic",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "pine",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "pineapple",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "plum",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "popcorn",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "potato",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "powdery",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "pungent",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "radish",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "raspberry",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "ripe",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "roasted",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "rose",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "rummy",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "sandalwood",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "savory",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "sharp",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "smoky",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "soapy",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "solvent",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "sour",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "spicy",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "strawberry",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "sulfurous",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "sweaty",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "sweet",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "tea",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "terpenic",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "tobacco",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "tomato",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "tropical",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "vanilla",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "vegetable",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "vetiver",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "violet",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "warm",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "waxy",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "weedy",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "winey",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "woody",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 1000
+    }
+  ]
+}
